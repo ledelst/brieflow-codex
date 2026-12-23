@@ -1,0 +1,22 @@
+schema_version: 1
+pipelines:
+  brieflow:
+    skill: .agents/skills/brieflow-amarel/SKILL.md
+    reviewed_on: "2026-12-22"
+    qualification: reviewed_only
+    repositories:
+      brieflow:
+        role: engine
+        url: https://github.com/cheeseman-lab/brieflow
+        release: v1.5.2
+        reviewed_head: "d64f9ec352fed3390a6603fca23316fa49d345de"
+      brieflow-analysis:
+        role: screen_template
+        url: https://github.com/cheeseman-lab/brieflow-analysis
+        release: v1.5.2
+        reviewed_head: "c586a31bd071a1f46c6671a08fe85b908ee32859"
+      brieflow-auto:
+        role: design_reference_only
+        url: https://github.com/cheeseman-lab/brieflow-auto
+        release: v0.5.46
+        reviewed_head: "14a68a3b118de04adc9bb360cd3048d638d31525"

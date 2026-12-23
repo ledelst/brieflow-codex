@@ -1,0 +1,23 @@
+# Only the reviewed guidance, registry and documentation belong in this repository.
+# Add exceptions deliberately when new project files are introduced.
+/*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/pipelines.yaml
+!/.agents/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/brieflow-amarel/
+/.agents/skills/brieflow-amarel/*
+!/.agents/skills/brieflow-amarel/SKILL.md
+!/docs/
+/docs/*
+!/docs/development/
+!/docs/users/
+/docs/development/*
+!/docs/development/baseline.md
+!/docs/development/progress.md
+/docs/users/*
+!/docs/users/README.md
