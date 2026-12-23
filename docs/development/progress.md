@@ -44,3 +44,40 @@ Static checks passed for matching exclusions, baseline versions, skill header st
 The researcher confirmed that a fresh Codex session listed brieflow-amarel. The supplied response matched all three reviewed versions, repository roles and four exclusions. The response reported no commands or analysis activity. Both Git status checks listed the same eight untracked files. Updated the project overview and researcher guide.
 
 This completes repository skill discovery. It leaves standalone plugin packaging, GitHub authentication and Amarel execution unverified. Next milestone is Phase 3 packaging.
+
+## 2026-12-23 — Initial GitHub publication
+
+The researcher pushed the eight Phase 1 and 2 files to origin/main. The reported push succeeded and local main and origin/main both resolved to af2101be4150ec3c13a9d45ead31ae00f4ed4f6d. This verified Git access from the researcher’s terminal. Standalone plugin packaging and Amarel runtime qualification remain pending.
+
+## 2026-12-23 — Phase 3 portable package 0.1.0
+
+- Used the [OpenAI portable plugin format](https://developers.openai.com/plugins/build/plugins). Added a root manifest inside the plugin and a repository catalog. No hooks, external connections or execution components. The plugin folder contains no lab policy or registry. The skill explicitly limits assistance to documentation when relevant lab guidance or authorization is unavailable.
+- Moved the single skill into the plugin. A relative directory symlink preserves the Phase 2 registry path on systems supporting symlinks. Git may show the original file as deleted until the link and moved file are staged together. Updated Git exceptions and researcher guidance.
+- Codex CLI 0.171.0 did not automatically list the catalog in an empty profile. In a temporary HOME and CODEX_HOME, ran `codex plugin marketplace add "$PWD"` at the repository root, then `codex plugin list --marketplace brieflow-lab --available --json`. The listing identified brieflow-codex@brieflow-lab 0.1.0 as available, disabled and uninstalled. The temporary profile warned that PATH helpers could not be created. No change to the user profile.
+- Pending checks include fresh-session discovery through the new link and a separately authorized installation test outside this repository. No installation, scientific work or remote publication performed.
+
+## 2026-12-23 — Phase 3 personal installation
+
+The researcher confirmed visibility through the relocated repository skill. Codex CLI 0.171.0 registered the local catalog with `codex plugin marketplace add "$PWD"` and installed `brieflow-codex@brieflow-lab` with `codex plugin add brieflow-codex@brieflow-lab --json`. From outside the project, `codex plugin list --marketplace brieflow-lab --json` reported 0.1.0 installed and enabled. Both cached files matched the source byte for byte. The sandbox warned about read-only PATH alias creation during inspection. Verification succeeded.
+
+A fresh chat outside the repository remains the check for independent skill discovery. Scientific execution and recovery remain untested. No commit or push.
+
+## 2026-12-23 — Independent selector check
+
+The researcher saw brieflow-codex in the separate folder. This development session lists the installed skill as brieflow-codex:brieflow-amarel and the repository skill as brieflow-amarel. Confirmed the cached skill name and clarified the guide. Independent invocation remains to be demonstrated.
+
+## 2026-12-23 — Independent test and 0.1.1 candidate
+
+The researcher’s outside-folder response identified the installed skill, three versions and restricted permissions correctly. It retained only the launcher exclusion explicitly, substituted design preferences for the other three and described a capability registry. The 0.1.0 source and cached skill matched byte for byte and contained all four rules. The cause of the response error is unconfirmed.
+
+Moved the four rules to the start of the source skill under the lab heading, requested verbatim reporting and clarified the role of pipelines.yaml. Updated the manifest and both guides. Static comparison checks the four lines against AGENTS.md. Version 0.1.0 remains installed. Installation and an independent repeat of the original test on 0.1.1 remain pending.
+
+## 2026-12-23 — Upgrade to 0.1.1
+
+Ran `codex plugin add brieflow-codex@brieflow-lab --json`. Outside the project, the CLI reported 0.1.1 installed and enabled despite a read-only PATH alias warning. Both cached files matched the source byte for byte. The installed exclusions matched AGENTS.md and the skill named pipelines.yaml. Repeat the original independent chat test to evaluate response accuracy.
+
+## 2026-12-23 — Phase 3 independent retest passed
+
+The researcher supplied the fresh-session 0.1.1 response. It correctly identified the installed skill and all three versions, reproduced the four exclusions in order, explained pipelines.yaml and distinguished unavailable context from confirmed file absence. It limited assistance to documentation and reported no operational actions. The installed skill matched the source, and its four exclusions matched AGENTS.md.
+
+This single response completes the packaging and discovery check. It does not establish repeatability, permission enforcement or scientific readiness. Phase 4 covers the upstream functionality and dependency audit.

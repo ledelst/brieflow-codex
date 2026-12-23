@@ -1,0 +1,10 @@
+{
+  "name": "brieflow-lab",
+  "interface": {"displayName": "Brieflow Lab"},
+  "plugins": [{
+    "name": "brieflow-codex",
+    "source": {"source": "local", "path": "./plugins/brieflow-codex"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}

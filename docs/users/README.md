@@ -1,6 +1,16 @@
 # Brieflow-Codex researcher guide
 
-**December 23, 2026** — A researcher confirmed that Codex listed the skill and correctly explained the three software versions and four project exclusions. This test covered documentation only. Scientific runs and automated recovery remain untested.
+**December 23, 2026** — In the development repository, a researcher confirmed that Codex listed the skill and correctly explained the three software versions and four project exclusions. This test covered documentation only. Scientific runs and automated recovery remain untested.
+
+## Independent plugin check
+
+In a fresh conversation outside the project, version 0.1.1 correctly listed all four exclusions and explained the registry. This resolved both errors seen in the 0.1.0 response for this test. Repeat the check after an upgrade.
+
+Compare the answer against all four exclusions in the [lab rules](../../AGENTS.md). The project registry is `pipelines.yaml`, which lists pipelines, skills and reviewed versions. No answer from the plugin grants permission to run an experiment.
+
+The [plugin](../../plugins/brieflow-codex/plugin.json) and repository skill share one source file. An installed copy can differ after source edits. The plugin was installed and verified as enabled in one personal Codex profile. Other users need their own setup. You can continue using the project folder without installing anything.
+
+To verify an installed copy, test in a fresh session in an empty folder outside this repository. If the selector shows only `brieflow-codex`, select that plugin and request its `brieflow-amarel` skill by name. The full skill identifier in Codex is `brieflow-codex:brieflow-amarel`. You can also check `/skills`. Ask for the three reviewed versions and the four exclusions using only the skill text. Ask which lab policies are missing. A correct answer acknowledges that the lab files do not travel with the plugin. Keep data and job management out of this check. If you see two copies inside the project, only the outside-folder test distinguishes the installed plugin from the project skill.
 
 ## What an approval covers
 
@@ -13,7 +23,7 @@ The project is for fixed-cell optical pooled screens combining in situ sequencin
 ## Check that Codex can find the skill
 
 1. Open the Brieflow-Codex folder in a fresh Codex session. Keep your experiment folder closed.
-2. Look for `brieflow-amarel` in the skill selector. If absent, check that you opened the project root containing the [skill file](../../.agents/skills/brieflow-amarel/SKILL.md).
+2. Look for `brieflow-amarel` in the skill selector. If absent, check that you opened the project root containing the [skill file](../../plugins/brieflow-codex/skills/brieflow-amarel/SKILL.md).
 3. Select the skill and ask “Using only the project documentation, explain the three reviewed software versions. Do not run commands, edit files or access experiment data.”
 4. Compare the response with the versions below. This checks whether Codex can use the guidance. It does not test a scientific run.
 

@@ -5,7 +5,24 @@ description: Support authorized Brieflow management, compatibility assessment, m
 
 # Brieflow — optical pooled screens on Amarel
 
+## Architectural exclusions
+
+When asked for exclusions or project boundaries, quote all four numbered items below in order before explaining them. Keep other design preferences separate. If the list is unavailable, report that limitation instead of reconstructing it.
+
+1. Automatic publication of GitHub issues.
+2. Self-modification of production software during active analysis.
+3. Introduction of a second workflow management system.
+4. Replacement of `flow.sh` or Snakemake.
+
+Evaluate other capabilities against laboratory authorization, scientific validity, data protection, software compatibility and Amarel requirements. Keep development separate from active production analyses.
+
+## Scope
+
 This is a **Codex routing Skill**, not a new pipeline. Follow the lab `AGENTS.md`, then the selected screen checkout's `README.md`, `analysis/flow.sh`, `analysis/slurm/config.yaml` and pinned engine's `brieflow/docs/source/` guides (`1.before_you_screen.md`, `2.installation_analysis_setup.md`, `notebook_editor_setup.md`, `3.running_modules.md`, `whats_new.md`). The **selected engine commit** controls supported commands. Upstream `brieflow-auto` is a **Claude Code** plugin, not a native Codex command or required installation.
+
+## When used outside the development repository
+
+The plugin contains this skill and its manifest. The development repository supplies lab rules in `AGENTS.md`, the pipeline and version registry in `pipelines.yaml`, and the reviewed commits in `docs/development/baseline.md`. These files are outside the plugin. The registry maps pipelines to skills and reviewed revisions. It cannot grant operational approval. Distinguish unavailable context from verified absence. Do not assume an unrelated working directory supplies the lab rules. If the applicable lab guidance or authorization is unavailable, limit assistance to general documentation and identify the missing context. Do not access experimental data, change files, install software or operate jobs. Plugin installation grants no authorization.
 
 ## Development reference versions
 
@@ -51,12 +68,3 @@ Track each capability as Proposed, Implemented, Tested, Approved or Suspended. R
 ## Quality assessment and scientific responsibility
 
 Report computational completion, technical validation, automated quality assessment and biological interpretation separately. Trace automated assessments to source evidence and documented criteria. Retain warnings, uncertainty, missing evidence and disagreements. Researchers decide biological acceptance and publication.
-
-## Project boundaries
-
-1. Automatic publication of GitHub issues.
-2. Self-modification of production software during active analysis.
-3. Introduction of a second workflow management system.
-4. Replacement of `flow.sh` or Snakemake.
-
-Evaluate other capabilities against laboratory authorization, scientific validity, data protection, software compatibility and Amarel requirements. Keep development separate from active production analyses.

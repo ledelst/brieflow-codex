@@ -9,9 +9,7 @@
 /.agents/*
 !/.agents/skills/
 /.agents/skills/*
-!/.agents/skills/brieflow-amarel/
-/.agents/skills/brieflow-amarel/*
-!/.agents/skills/brieflow-amarel/SKILL.md
+!/.agents/skills/brieflow-amarel
 !/docs/
 /docs/*
 !/docs/development/
@@ -21,3 +19,16 @@
 !/docs/development/progress.md
 /docs/users/*
 !/docs/users/README.md
+!/.agents/plugins/
+/.agents/plugins/*
+!/.agents/plugins/marketplace.json
+!/plugins/
+/plugins/*
+!/plugins/brieflow-codex/
+/plugins/brieflow-codex/*
+!/plugins/brieflow-codex/plugin.json
+!/plugins/brieflow-codex/skills/
+/plugins/brieflow-codex/skills/*
+!/plugins/brieflow-codex/skills/brieflow-amarel/
+/plugins/brieflow-codex/skills/brieflow-amarel/*
+!/plugins/brieflow-codex/skills/brieflow-amarel/SKILL.md
