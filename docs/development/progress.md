@@ -81,3 +81,11 @@ Ran `codex plugin add brieflow-codex@brieflow-lab --json`. Outside the project, 
 The researcher supplied the fresh-session 0.1.1 response. It correctly identified the installed skill and all three versions, reproduced the four exclusions in order, explained pipelines.yaml and distinguished unavailable context from confirmed file absence. It limited assistance to documentation and reported no operational actions. The installed skill matched the source, and its four exclusions matched AGENTS.md.
 
 This single response completes the packaging and discovery check. It does not establish repeatability, permission enforcement or scientific readiness. Phase 4 covers the upstream functionality and dependency audit.
+
+## 2026-12-23 — Phase 4 upstream audit
+
+Confirmed the Phase 3 checkpoint at 294b1f1. The latest three upstream releases and branch commits matched the registry. Inspected the full upstream tree, command and skill definitions, selected helper behavior and native launcher dependencies. Added the [comparison](phase-4.md), [file inventory](upstream-files.csv), Git allowlist entries and researcher guidance. The inventory covers 259 paths. Neither the file count nor the static review establishes runtime parity.
+
+The next decision is how to supply approved laboratory context outside this repository. Phase 5 covers Amarel compatibility and operational limits. The installed plugin and scientific software were unchanged.
+
+Verification passed for exact path agreement with the GitHub tree, 259 unique inventory entries, a matching skill and comparison row for each of ten commands, local documentation links and Git whitespace checks.

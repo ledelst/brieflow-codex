@@ -1,0 +1,260 @@
+path,group,review_scope
+.claude-plugin/marketplace.json,root,reference
+.github/ISSUE_TEMPLATE/config.yml,root,reference
+.gitignore,root,reference
+CHANGELOG.md,root,reference
+CLAUDE.md,root,reference
+HARNESS.md,root,reference
+LICENSE,root,reference
+README.md,root,reference
+docs/superpowers/plans/2026-06-07-interview-spec.csv,root,reference
+plugins/brieflow-auto/.claude-plugin/plugin.json,.claude-plugin,replace packaging
+plugins/brieflow-auto/Makefile,Makefile,development reference
+plugins/brieflow-auto/_test_screens/damavand.screen.yaml,_test_screens,metadata only
+plugins/brieflow-auto/_test_screens/jannu.screen.yaml,_test_screens,metadata only
+plugins/brieflow-auto/_test_screens/kazbek.screen.yaml,_test_screens,metadata only
+plugins/brieflow-auto/_test_screens/matterhorn.screen.yaml,_test_screens,metadata only
+plugins/brieflow-auto/bin/brieflow-marimo,bin,review launcher coupling
+plugins/brieflow-auto/bin/brieflow-run,bin,review launcher coupling
+plugins/brieflow-auto/cloud/README.md,cloud,defer outside Amarel scope
+plugins/brieflow-auto/cloud/_common.sh,cloud,defer outside Amarel scope
+plugins/brieflow-auto/cloud/build_vm_image.sh,cloud,defer outside Amarel scope
+plugins/brieflow-auto/cloud/dashboard.sh,cloud,defer outside Amarel scope
+plugins/brieflow-auto/cloud/preflight_quota.sh,cloud,defer outside Amarel scope
+plugins/brieflow-auto/cloud/provision_vm.sh,cloud,defer outside Amarel scope
+plugins/brieflow-auto/cloud/setup_gcp_project.sh,cloud,defer outside Amarel scope
+plugins/brieflow-auto/cloud/teardown_vm.sh,cloud,defer outside Amarel scope
+plugins/brieflow-auto/cloud/transfer_gcs_to_vm.sh,cloud,defer outside Amarel scope
+plugins/brieflow-auto/cloud/transfer_hpc_to_gcs.sh,cloud,defer outside Amarel scope
+plugins/brieflow-auto/cloud/transfer_local_to_gcs.sh,cloud,defer outside Amarel scope
+plugins/brieflow-auto/commands/brieflow-improve.md,commands,map intent
+plugins/brieflow-auto/commands/brieflow-issue.md,commands,map intent
+plugins/brieflow-auto/commands/brieflow-module.md,commands,map intent
+plugins/brieflow-auto/commands/brieflow-notebook.md,commands,map intent
+plugins/brieflow-auto/commands/brieflow-preflight.md,commands,map intent
+plugins/brieflow-auto/commands/brieflow-qc.md,commands,map intent
+plugins/brieflow-auto/commands/brieflow-run.md,commands,map intent
+plugins/brieflow-auto/commands/brieflow-setup.md,commands,map intent
+plugins/brieflow-auto/commands/brieflow-status.md,commands,map intent
+plugins/brieflow-auto/commands/brieflow-tune-memory.md,commands,map intent
+plugins/brieflow-auto/conftest.py,conftest.py,development reference
+plugins/brieflow-auto/data/config_tiers.yaml,data,review schema and provenance
+plugins/brieflow-auto/data/interview_template.json,data,review schema and provenance
+plugins/brieflow-auto/data/lab_defaults.yaml,data,review schema and provenance
+plugins/brieflow-auto/data/mem_recommendations_baseline.json,data,review schema and provenance
+plugins/brieflow-auto/data/qc_gates.yaml,data,review schema and provenance
+plugins/brieflow-auto/data/scaling_formulas_baseline.yaml,data,review schema and provenance
+plugins/brieflow-auto/hooks/hooks.json,hooks,review transcript handling
+plugins/brieflow-auto/pyproject.toml,pyproject.toml,development reference
+plugins/brieflow-auto/requirements-dev.txt,requirements-dev.txt,development reference
+plugins/brieflow-auto/scripts/README.md,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/TRACE_RECORDS.md,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/_ws_holder.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_aggregate_efficiency.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_backend.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_base_composition.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_base_order_probe.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_buckets.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_cell_runner.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_channels.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_classify.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_compute.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_connection.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_decisions.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_diag.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_disk.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_driver_watchdog.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_dryrun_preview.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_dye_balance_probe.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_failure_logs.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_findings.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_hooks.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_improve.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_interview.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_issue.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_issue_draft.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_launch_review.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_manifest.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_marimo.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_markers.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_monitor.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_notebook_ops.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_notify.sh,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_phases.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_preflight.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_probe.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_qc.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_recover.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_reorder_channels.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_resolve_resources.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_resolvers.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_rollout_hook.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_run.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_runloop.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_runner.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_screen_geometry.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_screen_yaml.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_smoketest.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_sweep.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_sweep_alloc.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_tiles.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_trace.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_validate_tree.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_watch.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_well_annotations.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/brieflow_wizard.py,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/marimo-pair/discover-servers.sh,scripts,review helper dependencies
+plugins/brieflow-auto/scripts/marimo-pair/execute-code.sh,scripts,review helper dependencies
+plugins/brieflow-auto/skills/brieflow-auto/SKILL.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-auto/references/analysis_env.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-auto/references/troubleshooting.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-improve/SKILL.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-issue/SKILL.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-module/SKILL.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-module/references/recovery_runbook.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-notebook/SKILL.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-notebook/references/wizard_workflow.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-preflight/SKILL.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-qc/SKILL.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-run/SKILL.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-setup/SKILL.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-setup/references/cloud_flow.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-setup/references/conda_env.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-setup/references/connection_handoff.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-setup/references/gcp_bootstrap.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-setup/references/machine_handoff.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-setup/references/setup_state_schema.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-setup/references/teardown_flow.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-status/SKILL.md,skills,review guidance
+plugins/brieflow-auto/skills/brieflow-tune-memory/SKILL.md,skills,review guidance
+plugins/brieflow-auto/tests/fixtures/notebook_coverage/clean.py,tests,reference tests only
+plugins/brieflow-auto/tests/fixtures/notebook_coverage/gap.py,tests,reference tests only
+plugins/brieflow-auto/tests/fixtures/notebook_coverage/interview_template.json,tests,reference tests only
+plugins/brieflow-auto/tests/fixtures/notebook_coverage/unpatchable.py,tests,reference tests only
+plugins/brieflow-auto/tests/fixtures/qc/aggregate/eval/CeCl-all_ChCo-DAPI_WGA__na_stats.tsv,tests,reference tests only
+plugins/brieflow-auto/tests/fixtures/qc/merge/eval/P-1__merge_summary.tsv,tests,reference tests only
+plugins/brieflow-auto/tests/fixtures/qc/phenotype/eval/segmentation/1/segmentation_overview.tsv,tests,reference tests only
+plugins/brieflow-auto/tests/fixtures/qc/preprocess/metadata/sbs/1/A/1/combined_metadata.parquet,tests,reference tests only
+plugins/brieflow-auto/tests/fixtures/qc/sbs/eval/mapping/1/mapping_overview.tsv,tests,reference tests only
+plugins/brieflow-auto/tests/fixtures/qc/sbs/eval/segmentation/1/segmentation_overview.tsv,tests,reference tests only
+plugins/brieflow-auto/tests/fixtures/sample_analysis/logs/efficiency_20260101_000000.log/efficiency_report_sample.csv,tests,reference tests only
+plugins/brieflow-auto/tests/test_accept_qc.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_additional_notes.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_aggregate_efficiency.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_backend_contract.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_base_composition.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_base_order_probe.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_branch_converge.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_brieflow_disk.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_brieflow_qc.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_brieflow_wizard.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_bucket_taxonomy.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_cell_runner.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_channel_conventions.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_channel_name_checks.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_classify_failure.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_cluster_target_miss.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_compute.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_computed_derivations.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_connection.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_decisions.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_det_range_probe.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_diag_bundle.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_disk_monitor.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_docs_match_code.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_driver_watchdog.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_dryrun_preview.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_dye_balance_probe.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_efficiency_group_steps.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_escalation_route.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_fd_limit_recovery.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_findings.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_findings_required.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_fingerprint_short_circuit.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_flavor_routing.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_forcerun_passthrough.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_forcerun_per_phase.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_formula_coverage.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_geometry_persist.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_headless_sweep.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_improve.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_improve_collect.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_indented_error_blocks.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_input_layout_check.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_instance_lock.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_interpreter_bin_on_path.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_interview_review.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_interview_summary_html.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_issue_draft.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_issue_open.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_joint_sweep.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_launch_review.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_lifecycle_hooks.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_local_backend.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_marimo_live.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_marimo_sweep_multitile.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_markers.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_mem_cap_coverage.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_merge_approach.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_monitor_cadence.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_multiround_orientation.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_notebook_param_coverage.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_notify_slack.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_numeric_wells.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_oom_cascade.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_oom_formula_floor.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_partition_strings.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_phases.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_plugin_health.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_preflight_combinatorial.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_probe_preprocess.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_progress_migration.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_progress_pause.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_qc_status_summary.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_recover_oom_hint.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_recover_submission_failure.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_resolve_all_phases.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_resolve_phase.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_resolver_registry.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_resolvers_combinatorial.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_resolvers_species.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_retention_edge_scaling.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_review_churn.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_review_fixes.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_run_flow_slurm.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_run_manifest.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_runloop_escalation_stash.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_runloop_qc_hook.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_runner.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_runner_decisions.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_runner_entry.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_runner_hooks.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_runner_loop.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_runner_range.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_sacct_window.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_scaling_formulas.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_screen_yaml_contract.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_screen_yaml_inputs.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_second_objs.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_slack_setup.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_smoketest.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_stale_terminal_marker.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_sweep_alloc.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_sweep_evidence_floor.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_sweep_parallel_tiles.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_sweep_pin.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_sweep_routing.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_sweep_tile_cap.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_sweep_timeouts_refine.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_template_consistency.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_tiles_per_well.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_trace.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_trace_capture.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_trace_interrupted.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_upstream_rerun_guard.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_validate_tree.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_watch.py,tests,reference tests only
+plugins/brieflow-auto/tests/test_well_annotations.py,tests,reference tests only
+plugins/brieflow-auto/tools/audit_csv_vs_canonical.py,tools,development review
+plugins/brieflow-auto/tools/compare_notebooks.py,tools,development review
+scripts/install_plugin.sh,root,reference

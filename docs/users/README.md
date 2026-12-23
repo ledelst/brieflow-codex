@@ -43,3 +43,11 @@ For planning, a public software version and whether the project is new or ongoin
 A completed computing job means the scheduler finished handling it. Technical review checks the expected files and warnings. Automated quality checks should identify their evidence, criteria and uncertainties. Biological acceptance requires a researcher's assessment of the evidence. Each outcome should be reported separately.
 
 For the exact software revisions, see the [development reference](../development/baseline.md).
+
+## What the current plugin can do
+
+The December 23 comparison with Brieflow-auto found that version 0.1.1 can explain the reviewed software, laboratory rules and quality reports. Ask it to distinguish what a report shows from what still needs review. Use artificial examples or approved summaries only.
+
+The ten Claude commands are not installed by this plugin. It has no verified ability to inspect a live run, operate notebooks, submit or recover jobs, adjust memory or approve results. Other tools available in a Codex session may still have access to files and commands. Selecting this skill grants no permission to use them.
+
+Before relying on an answer, check which project and software revision it describes and whether the lab rules are available. If the assistant cannot establish those facts, keep the discussion general. See the [comparison table](../development/phase-4.md) for the evidence still needed.

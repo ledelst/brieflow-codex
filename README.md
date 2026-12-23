@@ -2,7 +2,7 @@
 
 A Codex plugin and repository-local skill for researchers using Brieflow for fixed-cell optical pooled screens on Rutgers Amarel.
 
-**Phase 3 complete.** The installed [plugin](plugins/brieflow-codex/plugin.json) passed a documentation check outside the development repository on version 0.1.1. Scientific execution and recovery on Amarel remain unqualified.
+**[Phase 4 audit](docs/development/phase-4.md) complete.** The installed [plugin](plugins/brieflow-codex/plugin.json) passed a documentation check outside the development repository on version 0.1.1. Scientific execution and recovery on Amarel remain unqualified.
 
 ## For researchers
 
