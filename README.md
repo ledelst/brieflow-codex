@@ -4,6 +4,8 @@ A Codex plugin and repository-local skill for researchers using Brieflow for fix
 
 **[Phase 5 Amarel assessment](docs/development/phase-5.md) complete.** The installed [plugin](plugins/brieflow-codex/plugin.json) passed a documentation check outside the development repository on version 0.1.1. Scientific execution and recovery on Amarel remain unqualified.
 
+**[Phase 6A preview](docs/development/phase-6a.md) · 0.2.1** adds a documentation-only permission review. Version 0.2.1 is enabled in the test profile. All seven synthetic scenarios passed across versions 0.2.0 and 0.2.1. Tool enforcement remains untested.
+
 ## For researchers
 
 Start with the [researcher guide](docs/users/README.md). Open this repository in Codex and check for `brieflow-amarel` in the skill selector. For a documentation-only check, ask it to explain the reviewed versions without running commands or accessing experimental data.

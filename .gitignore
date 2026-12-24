@@ -35,3 +35,10 @@
 !/docs/development/phase-4.md
 !/docs/development/upstream-files.csv
 !/docs/development/phase-5.md
+!/plugins/brieflow-codex/skills/brieflow-amarel/references/
+/plugins/brieflow-codex/skills/brieflow-amarel/references/*
+!/plugins/brieflow-codex/skills/brieflow-amarel/references/policy.json
+!/tests/
+/tests/*
+!/tests/policy.test.js
+!/docs/development/phase-6a.md

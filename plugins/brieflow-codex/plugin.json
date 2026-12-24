@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "brieflow-codex",
-  "version": "0.1.1",
+  "version": "0.2.1",
   "description": "Review Brieflow software versions, Amarel requirements and researcher approvals for fixed-cell optical pooled screens."
 }

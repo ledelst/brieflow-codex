@@ -1,0 +1,21 @@
+{
+  "revision": 1,
+  "default": "documentation_only",
+  "override": ["prohibition", "present", "blocked"],
+  "checks": [
+    ["prohibition", "clear", "hold"],
+    ["conflict", "resolved", "hold"],
+    ["lab_rules", "verified", "documentation_only"],
+    ["registry", "matched", "documentation_only"],
+    ["project_rules", "reviewed", "hold"],
+    ["project_identity", "matched", "hold"],
+    ["qualification", "approved", "hold"],
+    ["formal_approval", "satisfied", "hold"],
+    ["researcher_scope", "current", "hold"],
+    ["action", "covered", "hold"],
+    ["data_access", "covered", "hold"],
+    ["resource_limits", "covered", "hold"],
+    ["stop_conditions", "clear", "hold"]
+  ],
+  "all_checks_met": "review_only"
+}
