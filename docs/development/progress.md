@@ -89,3 +89,130 @@ Confirmed the Phase 3 checkpoint at 294b1f1. The latest three upstream releases 
 The next decision is how to supply approved laboratory context outside this repository. Phase 5 covers Amarel compatibility and operational limits. The installed plugin and scientific software were unchanged.
 
 Verification passed for exact path agreement with the GitHub tree, 259 unique inventory entries, a matching skill and comparison row for each of ten commands, local documentation links and Git whitespace checks.
+
+## 2026-12-23 — Phase 5A login software inventory
+
+Starting revision 0b50bf7. A read-only login shell inspection on amarel3 found no SLURM_JOB_ID. Used module list, avail and spider, checked MODULEPATH and command resolution, queried version strings and checked setup script readability. The first module listing reported a read-only cache write warning. Repeated terse catalog lookups agreed for the tools below.
+
+Lmod 9.4 reported no loaded modules. The search path included community, standard Core and administrative Lmod Core directories. The announced modulefiles-new setup script was readable but its directory was outside this search path. The active view did not list apps, shpc or StdEnv. No stack switch was attempted. This does not establish site-wide migration status.
+
+| Tool | Current shell | Visible module choices |
+|---|---|---|
+| Conda family | Conda 24.5.0, base active | Miniforge 26.3.2-ez82, Micromamba 2.8.1-ty308 |
+| Python | 3.12.4 | Python 2.7.12 and 3.8.2 listed directly |
+| Containers | Apptainer 1.6.0-1.el9, singularity resolves to Apptainer | Apptainer 1.5.2-wr178, Singularity 3.1.0 |
+| Git | 2.47.3 | Git 2.55.0-es1415 |
+
+The shell could not resolve uv, mamba, micromamba or spack directly. No conclusion about other environments follows. The observed Python minor version agrees with the baseline. Package compatibility, lab environment approval and compute-node availability remain unknown. Phase 5B should identify approved candidate environments before assessing compatibility. No modules loaded, environments altered, jobs submitted or experimental data inspected.
+
+## 2026-12-23 — Phase 5A.1 interactive CPU comparison
+
+The researcher supplied metadata for Slurm job 65794575 on hal0385, main partition, 2 CPUs and 4096 MiB. CPU, memory and cpuset cgroup paths identified the same job and step. Membership alone does not verify enforcement limits. Codex remained on amarel3.
+
+The compute shell reported RHEL 9.6 x86_64. Lmod 9.4, no loaded modules, module search paths, selected catalog entries, Python 3.12.4, Conda 24.5.0 (base) and Apptainer 1.6.0-1.el9 matched the login observations. Both shells lacked directly accessible mamba, micromamba, uv and spack. Git 2.47.3 was available on the login node only. Both catalogs listed git/2.55.0-es1415. Loading that module was not tested.
+
+One interactive session does not establish batch or GPU availability. In Phase 5B check whether approved environments need Git at runtime. Keep missing Git distinct from an unverified software revision. No module change or scientific run was requested for this comparison.
+
+## 2026-12-23 — Phase 5B registered environment inventory
+
+Read Conda registration and installed package metadata without activating environments or importing scientific code. Resolved duplicate filesystem aliases before counting. Four editable Brieflow installs reported 1.5.1, 1.5.0, 1.3.0 and 1.1.0. None reported 1.5.2. Both 1.5.x environments reported Python 3.12.16, Snakemake 9.19.0, marimo 0.25.0, Slurm executor 2.6.0, NumPy 2.0.2 and pandas 2.3.0. The latter three differ from the reviewed baseline. The 1.1.0 environment had multiple NumPy and pandas metadata versions. Actual import behavior was not tested.
+
+These labels do not identify live source revisions or establish lab approval. Unregistered installations and containers were outside scope. Preserve prior environments. Verify the intended checkout and its relationship to a selected environment before qualification.
+
+## 2026-12-23 — Phase 5B revision and remaining plan
+
+The [installation guide](https://brieflow.readthedocs.io/en/latest/2.installation_analysis_setup.html) recommends a screen-specific editable installation while acknowledging a shared alternative. Adopt the separate installation for every new screen, including screens on the same release. This supersedes selecting an existing laboratory environment as the default. Use prior inventory only as historical context. The reusable Codex plugin stays independent.
+
+- 5B.1 — Assess prerequisites for a fresh per-screen environment. The reviewed recipe specifies Python 3.12, uv and pip inside it. Missing uv in base is not a blocker. Confirm approved Git and dependency access where installation would occur. Git was absent from the sampled compute shell. Treat optional external-service extras separately.
+- 5C and 5C.1 — Establish site limits, authorized installation location and per-screen Slurm profile requirements. Assess GPU availability separately when relevant.
+- 5D — Budget storage for each checkout, environment, test data and outputs. Protect previous screens. Keep local and sensitive records outside Git.
+- 5E — Report readiness separately for the site and each screen. Before qualifying a screen, verify its template origin, actual screen and engine commits, environment identity, editable library path under that screen's submodule, software versions, fresh outputs and approved profile. A matching version alone is insufficient. The upstream small test requires download and compute authorization and demonstrates technical installation only.
+- Phases 6–8 — Make project identity part of permission and reporting checks. Use synthetic pairs with identical version labels but different paths to verify that an environment linked to another screen is flagged before execution.
+
+No repository was provisioned and no installation, download or job was initiated. Updated the researcher guide. Installed plugin behavior remains unchanged.
+
+## 2026-12-23 — Phase 5B.1 per-screen prerequisites
+
+Read-only review at 0b50bf7. The [pinned installation guide](https://github.com/cheeseman-lab/brieflow/blob/d64f9ec352fed3390a6603fca23316fa49d345de/docs/source/2.installation_analysis_setup.md) and current guide agree on a named environment with Python 3.12, uv and pip. Git and dependency downloads are required for the documented installation. The base shell need not supply uv.
+
+| Check | Evidence | Remaining question |
+|---|---|---|
+| Environment separation | Conda 24.5.0 supports named environments. No module was loaded. | A real screen must have a unique environment and confirmed editable source location. |
+| Storage access | Conda reported two environment directories and two cache directories. All appeared read-only inside the sandbox. Outside it, the login account had write and traversal flags for one directory in each category. | Flags alone do not establish approved use, compute visibility, quota or actual write success. No write test performed. |
+| Git | Lmod avail and spider listed git/2.55.0-es1415. Module metadata referenced an executable visible on the login node. The earlier compute session lacked Git on PATH. | Compute availability with the module remains untested. |
+| Dependency access | Public documents were reviewed through connected services. | Approved package sources and access from an installation allocation remain unknown. No cluster connectivity probes performed. |
+
+Disposition: metadata review complete, installation readiness unresolved. Phase 5C should establish site policy and authorized allocation conditions. Phase 5D should establish persistent storage and cache capacity. Record actual screen identity and paths only in private records. No provisioning, activation, module loads, downloads of software or Slurm work.
+
+## 2026-12-24 — Phase 5C published policy review
+
+Use the [Amarel User Guide](https://user-guide-f4258a.gitlab.io/) for site policy alongside lab restrictions and the selected checkout. Recheck guidance at qualification. Keep published examples separate from live limits and individual approvals. The following decisions apply to future development.
+
+- [Job basics](https://user-guide-f4258a.gitlab.io/jobs/) and [interactive allocations](https://user-guide-f4258a.gitlab.io/jobs/interactive/) distinguish preparing and submitting work from running it. The reviewed pages do not specifically authorize a persistent Snakemake controller on a login node. Keep its placement unresolved until OARC confirms. Preserve lab restrictions on installations and tests.
+- [Amarel partitions](https://user-guide-f4258a.gitlab.io/jobs/partitions/) distinguish Amarel from Newark. The main CPU queue allows preemption. Its listed 72-hour ceiling and 500 submission limit do not determine workflow concurrency. The gpu quality of service allows one GPU in use at a time per user. Verify actual account and queue limits before selecting any resource settings. Include interruption without silent resumption in synthetic tests.
+- [Monitoring](https://user-guide-f4258a.gitlab.io/jobs/monitoring/) calls for individual status checks or accounting queries. Avoid persistent or duplicate queue polling. The one-minute watch exception is for active supervision only. Review native controller polling separately before qualification.
+- [Conda](https://user-guide-f4258a.gitlab.io/software/apps/conda/) and [software installation](https://user-guide-f4258a.gitlab.io/software/installing-software/) describe user-managed software in home storage. These examples do not establish compute-node network access or site approval for a specific installation. Confirm permitted dependency sources and locations before provisioning.
+- Phase 5D should check both space and file count using [storage utilization](https://user-guide-f4258a.gitlab.io/filesystems/utilization/). Account for [scratch purge policy](https://user-guide-f4258a.gitlab.io/accounts/policy/) and distinguish [snapshots](https://user-guide-f4258a.gitlab.io/filesystems/snapshots/) from independent backups. The previous environment permission check does not settle quota or retention.
+- The guide review does not establish permission for external AI processing of research data. Retain the privacy restrictions. No live scheduler queries, job submissions, installations or site configuration changes occurred.
+
+## 2026-12-24 — Phase 5C.1 scheduler access review
+
+At revision 0b50bf7, queried user associations and the default account with sacctmgr, checked partition state with sinfo, compared scontrol partition rules to the account and local groups, and inspected QoS limits with sacctmgr. The sandbox could not reach Slurm accounting. Read-only queries outside the sandbox succeeded. Account names and membership lists were excluded. The default account matched the allow lists for all four reviewed partitions. Group and job QoS filters showed no explicit block. The user association listed normal. Partition QoS is a separate layer.
+
+| Partition | Partition QoS | Submission ceiling per user | Other observed per-user limit |
+|---|---|---:|---|
+| main (default) | main | 500 | 6,720 CPUs |
+| nonpre | main | 500 | Same QoS as main |
+| gpu | gpu | 200 | GPU count absent from returned per-user resource field |
+| mem | mem | 100 | 100 running jobs |
+
+All four were up and showed DefaultTime 00:02:00 and MaxTime 72 hours. Do not add the two main QoS ceilings together or use submission ceilings as workflow concurrency. Review explicit runtime settings before any later submission. No active usage or capacity check was made.
+
+The [Amarel guide](https://user-guide-f4258a.gitlab.io/jobs/partitions/) specifies one GPU in use per user. Retain this limit despite the blank field. It describes nonpre as protected from priority and owner preemption. REQUEUE is the configured response to preemption, not proof a particular job can be preempted. Verify guarantees before relying on them. Other account restrictions and current usage may reduce eligibility. No test submissions, changes to jobs, or changes to site settings. GPU runtime compatibility remains for Phase 5C.2.
+
+## 2026-12-24 — Phase 5C.2 GPU inventory, live verification pending
+
+At 0b50bf7 on the login host, no allocation was active. The sandbox blocked the initial Slurm connection. Read-only sinfo queries outside it reported 55 nodes in the gpu partition. Feature labels grouped them into Volta (3), Ampere (20) and Ada Lovelace (32). Generic resource counts were two GPUs on 9 nodes, three on 24 and four on 22, or 178 configured devices. These are inventory counts independent of availability and eligibility. A single user-filtered squeue query showed no jobs in that partition at inspection time.
+
+The login module catalog listed CUDA 10.0, 11.7.1, 12.1.0 and 12.8.1, cuDNN 7.0.3 and 9.19.0.56-cuda12, and Apptainer 1.5.2-wr178. No module was loaded. This evidence cannot establish driver, device memory or framework compatibility. Retain the [published one-GPU limit](https://user-guide-f4258a.gitlab.io/jobs/partitions/).
+
+Proposed separate check pending authorization: one GPU, one CPU, 4 GiB host RAM and five minutes on gpu. Confirm Slurm job and device assignment before querying only the assigned device's model, memory and driver. Stop on ambiguous device mapping. No scientific software, benchmarks, data, install or output files. A single observation covers only the sampled device.
+
+## 2026-12-24 — Phase 5C.2 live hardware check
+
+Slurm job 65820375 on gpuk012 used srun in the gpu partition with one CPU, one GPU, 4 GiB host memory and a five-minute limit. The process belonged to the job cgroups. SLURM_JOB_GPUS was empty, while SLURM_STEP_GPUS and CUDA_VISIBLE_DEVICES both identified device 2. The probe matched the device minor to its PCI address and queried that GPU with nvidia-smi. It reported NVIDIA L40S, 46,068 MiB total device memory and driver 580.126.09. A single sacct query confirmed COMPLETED, exit 0:0, one second elapsed and one GPU allocated. The allocation ended.
+
+Only hardware metadata was checked. No framework, container, model or scientific workload ran. This result cannot qualify other devices or a screen environment. Phase 5D covers storage and retention.
+
+## 2026-12-24 — Phase 5D storage and data protection
+
+At 0b50bf7, checked GPFS mount metadata, home and scratch user quotas (mmlsquota, 1M units), file limits and top-level directory permissions. The sandbox blocked an internal pipe, so the quota and access checks were repeated outside it. Both directories reported owner-only mode and account write/traversal flags. Both were below soft quotas, without an active grace countdown. File quota and limit fields were zero, so no positive user file ceiling was shown. These checks do not establish effective access to every file, compute-node mounts or guaranteed capacity. Home had unsettled accounting. Recheck before substantial work.
+
+The group and environment metadata did not identify the intended project fileset. This does not rule out project membership. Verify the owner-designated fileset and site, group sharing, current byte and file quotas, retention and independent backup before treating project storage as available. Avoid searching project contents. Keep account-specific figures and paths out of Git.
+
+- [Utilization](https://user-guide-f4258a.gitlab.io/filesystems/utilization/) describes scratch removal after 90 days of inactivity. [Account policy](https://user-guide-f4258a.gitlab.io/accounts/policy/) also identifies prolonged over-quota use as a purge risk. No guaranteed scratch lifetime.
+- [Snapshots](https://user-guide-f4258a.gitlab.io/filesystems/snapshots/) describes weekly home and project snapshots retained up to four weeks. Verify independent backup and restore arrangements for irreplaceable data.
+- [Rutgers IT guidance](https://it.rutgers.edu/2026/10/15/important-free-or-discounted-ai-offers-and-rutgers-data/) requires appropriate review and approval before restricted information enters AI services. No institutional clearance inferred from local access or plugin installation.
+- Phase 5E should distinguish measured headroom from screen-specific requirements. Include peak temporary storage, persistent outputs, software and cache costs, file counts, existing workloads and reserve. No storage changes, data reads, downloads or jobs.
+
+## 2026-12-24 — Phase 5D storage reassessment
+
+After the researcher removed two older environments, repeated home and scratch quota queries in the same units and checked registered package metadata. Home usage and file count declined, with some unsettled accounting. Scratch was unchanged. The registered Brieflow versions now observed are 1.5.0 and 1.5.1. The earlier inventory is historical. Registration does not establish the live source revision.
+
+Keep home under consideration for a dedicated environment if the forecast covers peak installation space, caches and reserve. Do not extrapolate environment size from the net quota change. Avoid further cleanup based on this snapshot. Project storage and backup arrangements remain unverified. No environments were altered during the review.
+
+## 2026-12-24 — Phase 5D.1 storage model confirmed
+
+The researcher uses Amarel scratch for working copies and Rutgers Research Data Storage (RDS) for retained copies. A dedicated Amarel project fileset is no longer a prerequisite for this plan. Reviewed the supplied connection guide, including its Linux/Amarel section, [RDS overview](https://it.rutgers.edu/research-data-storage/) and [Rutgers FAQ](https://it.rutgers.edu/research-computing/research-computing-faqs/). The attachment remains outside Git.
+
+- Treat direct job reads or writes on RDS as incompatible with the site guidance. Include a synthetic path check during future validation. SFTP is a documented transfer option. Do not assume a mount, automatic transfer authority or access from compute jobs.
+- Keep transfer status separate from scheduler completion and scientific review. Record transfer evidence privately. Missing or inconsistent verification means retention is unconfirmed. Never remove working copies automatically.
+- Phase 5E should flag unverified RDS capacity, retention and restore arrangements, data classification and authorization. Service redundancy alone cannot establish recovery from deletion. No connection, copy, data inspection or cleanup performed.
+
+## 2026-12-24 — Shared RDS allocation clarified
+
+The researcher supplied the total lab allocation for planning. Keep the exact storage budget outside Git. For Phase 5E, distinguish the reported total from current free space and capacity reserved for other projects. Current usage and recovery arrangements remain unverified. No RDS connection was made.
+
+## 2026-12-24 — Phase 5E consolidated review
+
+Consolidated the earlier observations in the [Amarel assessment](phase-5.md), linked it from both entry points and added only that report to the Git allowlist. Rechecked the published partition, monitoring, scratch and snapshot guidance. The later environment inventory and confirmed scratch/RDS arrangement supersede earlier planning assumptions. Site observations support Phase 6 development with artificial examples. No production screen is qualified. No new cluster jobs, installations, transfers or data access occurred during consolidation.
