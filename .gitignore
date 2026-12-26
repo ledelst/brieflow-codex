@@ -42,3 +42,7 @@
 /tests/*
 !/tests/policy.test.js
 !/docs/development/phase-6a.md
+!/docs/development/phase-6b.md
+!/tests/identity.test.js
+!/tests/combined.test.js
+!/tests/report.test.js

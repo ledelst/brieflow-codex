@@ -147,3 +147,65 @@ The RDS allocation is shared across the lab. Before a new screen, confirm curren
 ### What a completed permission review means
 
 All seven fictional examples received the expected decisions across two plugin versions. In the final example all requirements were satisfied. The result, `review_only`, means the assistant can summarize the evidence. It does not permit the assistant to act or prove that permissions are enforced by the software. See the [test summary](../development/phase-6a.md).
+
+### How can two screens use the same version but different code?
+
+Suppose you select screen Beta. Its software environment may still point to the copy of Brieflow used for screen Alpha. Both copies can show the same version number. An approval for Alpha covers only Alpha.
+
+The [Phase 6B design](../development/phase-6b.md) proposes three findings. **Mismatch** means the evidence points to a different project or software copy. **Unverified** means a check is incomplete, outdated or needs review because files changed. **Consistent** means the supplied details agree. None grants permission to run an analysis.
+
+Version 0.2.1 cannot check this automatically. If you are unsure which screen or environment is selected, pause and confirm both before proceeding. Keep private paths and project records out of chat.
+
+### Which Brieflow revision belongs to my screen?
+
+The Phase 6B.2 design compares three pieces of information.
+
+1. The Brieflow revision selected for your screen.
+2. The revision recorded in the screen's own repository.
+3. The revision actually present in the screen's Brieflow folder.
+
+For example, if the first two disagree and the folder is unavailable, the report should flag the disagreement and say that the third revision is unknown. Confirm which pairing was intended before changing anything. An older screen can be internally consistent even after a newer version becomes available.
+
+These comparisons have been tested with fictional examples only. The installed plugin has no live repository check.
+
+### Can the right Conda environment still use the wrong screen?
+
+Yes. An editable installation points to a working copy of Brieflow. The environment can have the expected name and Python version while still pointing to another screen's copy. Python can also load code from a different location than the installation records indicate.
+
+The Phase 6B.3 design checks which environment was intended, which Python is running and where the loaded Brieflow code came from. A check in a login shell cannot establish what a notebook or Slurm job used.
+
+For example, suppose the installation points to Beta but there is no evidence about what Python loaded. The loaded copy is **unverified**. If Python demonstrably loaded Alpha instead of Beta, that is a **mismatch**. Pause and confirm the intended screen and environment before changing either installation.
+
+These are fictional examples. Version 0.2.1 cannot inspect or repair environments.
+
+### What if several checks disagree?
+
+The Phase 6B.4 design gives two answers. Do the screen and software match the plan? What does the permission review allow?
+
+Suppose the screen has a different Brieflow revision than expected, someone edited the local copy and the Python environment is unknown. The overall finding is **mismatch**. The report should also mention the edits and missing Python evidence. Confirm the intended revision first and preserve the edits for review.
+
+Even if every permission check passed, this discrepancy would put the request on hold. Conversely, matching software cannot restore revoked approval. These examples use fictional records. The installed plugin cannot verify the screen automatically.
+
+### Reading a fictional identity report
+
+Read the first line for the permission decision. The remaining lines explain what agrees with the plan and what needs attention. This example comes from the Phase 6B.5 development tests.
+
+```text
+hold — project_identity — The evidence disagrees with the plan.
+Fictional identity review — mismatch
+Screen named in the scope record — Consistent
+Software copies — Mismatch — screen revision. Local edits — screen files
+Python environment — Unverified — Python version
+Confirm the intended software copies and preserve local edits.
+Compatibility and scientific quality were not tested. No execution rights granted.
+```
+
+Here the screen name agrees, but the screen repository contains a different revision than expected. Confirm which revision was intended before considering any changes. Keep the local edits for review. The Python version is still unknown.
+
+A matching screen name cannot establish current approval. Even a fully consistent report with the outcome `review_only` grants no permission to run an analysis. The installed plugin cannot produce this report from a live screen.
+
+### What the Phase 6B tests establish
+
+The development tests covered all twelve combinations of the three identity findings and four permission outcomes. For example, two records that both say “unknown” about the Python version leave that version unverified. When the intended version is known and a different valid version is observed, the report flags a mismatch.
+
+The examples use fictional records. They cannot tell you which copy of Brieflow your screen used. Version 0.2.1 still provides documentation and permission review only. No installation or environment change is needed for this milestone.

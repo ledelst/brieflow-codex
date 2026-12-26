@@ -262,3 +262,39 @@ The supplied 0.2.1 response identified all four fictional resource overages and 
 ## 2026-12-24 — Phase 6A.1 Test 7 passed and review closed
 
 Compared all 13 submitted rows with the revision 1 checklist. Every field and value matched. The response gave review_only and explicitly withheld execution. Reran the isolated JavaScript specification test with 25 passing cases. The [consolidated review](phase-6a.md) records all seven scenarios and version coverage. Phase 6B is next. No operational authorization was granted.
+
+## 2026-12-25 — Phase 6B started
+
+Reviewed the Phase 6A baseline at a3468eb. Drafted the [identity and provenance design](phase-6b.md), added a development-only comparison test and allowed both files in .gitignore. Updated the researcher guide and project overview. Separated confirmed local changes from unavailable evidence so a report can preserve both alongside conflicting identities.
+
+In an isolated JavaScript runtime, testIdentity passed 27 fictional cases and testPolicy passed all 25 existing cases against the repository skill and policy. The two suites run separately. No live evidence collection, plugin upgrade, project inspection, Slurm job or permission enforcement test took place. Next, specify trusted sources and permitted metadata for repository and environment checks before connecting the comparison to the plugin.
+
+## 2026-12-25 — Phase 6B.2 repository and version review
+
+Defined proposed evidence sources and limits in the [Phase 6B design](phase-6b.md). Added a separate repository comparison to the development test and explained the three engine revisions in the user guide. The first design compared the observed engine with its expected revision and its pin. Added the direct expected-to-pin comparison so an inaccessible engine cannot hide an independently visible discrepancy.
+
+In isolated JavaScript, testRepository passed 29 fictional cases, testIdentity passed 27 and testPolicy passed 25. Coverage includes stale snapshots, separate copies of the same revision, malformed identifiers, changes and incomplete evidence. No real screen, remote, interpreter or scheduler was queried. Live evidence collection remains undesigned at the implementation level and requires separate authorization. Phase 6B.3 will address environment identity.
+
+## 2026-12-25 — Phase 6B.3 environment identity
+
+Extended the [design](phase-6b.md) and synthetic comparison to distinguish the designated Conda environment, Python interpreter and prefix, editable target and loaded source. Added a researcher example and updated the overview. The model separates login, notebook and batch contexts. Revised the initial comparison to require an explicit editable installation plan. Unsupported plans remain unverified.
+
+In isolated JavaScript, testEnvironment passed 35 cases, testRepository 29, testIdentity 27 and testPolicy 25. The tests use normalized fictional identities. No path resolution, live process observation, dependency validation or enforcement was tested. No screen inspection, environment activation, installation or Slurm operation occurred. Next, combine findings in Phase 6B.4 without losing unresolved repository or environment evidence.
+
+## 2026-12-25 — Phase 6B.4 combined assessment
+
+Added the [combined specification](../../tests/combined.test.js), reused the repository and environment comparisons and shared the revision 1 policy evaluation across tests. Checked that each checklist row has its expected fallback and the prohibition override is intact. Documented the decision table, updated the overview and added a researcher example. The combined result retains conflicts, missing confirmations and edits separately. Identity problems can tighten a permission outcome and cannot relax it.
+
+The isolated JavaScript run passed 33 combined cases, including three added for malformed or divergent checklists. All 116 earlier cases passed, for 149 distinct cases. The policy fixture check repeats during combined testing and is counted once. No live metadata collection, plugin installation, enforcement test, environment inspection or Slurm work occurred. Phase 6B.5 will develop the researcher report.
+
+## 2026-12-25 — Phase 6B.5 researcher report
+
+Added the [report specification](../../tests/report.test.js) and reused the combined assessment's fictional records. Updated the overview, design and researcher guide with a generated example. Replaced the ambiguous label “Screen approval” with “Screen named in the scope record” and tested revoked approval alongside a matching screen.
+
+In isolated JavaScript, 26 report cases and 149 earlier cases passed, for 175 distinct cases. Coverage included all 13 permission fields, missing or inconsistent checklists, local edits, mixed findings and omission of fictional private values. The formatter remains development-only. No real screen, installation, scheduler or data was inspected. Phase 6B.6 will review the scenarios and remaining gaps.
+
+## 2026-12-26 — Phase 6B.6 synthetic validation closed
+
+Reviewed the development changes against a3468eb and reran the original 175 checks. Additional probes reproduced false agreement on unknown values and acceptance of matching malformed policy copies. Tightened shared identity validation, Python series checks and revision 1 checklist structure. Removed the unresolved label for a confirmed prohibition. Updated the earlier version mismatch fixture to use two valid series.
+
+Added 25 checks and verified all 200 in isolated JavaScript. Simulated the test entry points with in-memory fixtures and confirmed the user guide example matched the formatter. See the [validation record](phase-6b.md) for coverage, reproduction instructions and gaps. Native Node.js on Amarel, live collection, packaged integration and enforcement remain untested. No screen access, installation, job or plugin change occurred. Retain 0.2.1 and carry the execution control design into Phase 6C.

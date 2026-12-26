@@ -1,4 +1,17 @@
 // Synthetic specification test. No project inspection, permission grants or actions.
+// Call only with the validated revision 1 fixture, or null for unavailable policy.
+function policyOutcome(policy, input) {
+  if (input.prohibition === "present") return "blocked";
+  if (!policy) return "documentation_only";
+  let outcome = policy.all_checks_met;
+  for (const [key, value, result] of policy.checks) {
+    if (input[key] === value) continue;
+    if (result === "documentation_only") return result;
+    outcome = result;
+  }
+  return outcome;
+}
+
 function testPolicy(policy, skill) {
   const copy = skill.match(/```json\s+([\s\S]*?)\s+```/);
   if (!copy || JSON.stringify(JSON.parse(copy[1])) !== JSON.stringify(policy))
@@ -9,27 +22,23 @@ function testPolicy(policy, skill) {
     qualification: "approved", formal_approval: "satisfied", researcher_scope: "current",
     action: "covered", data_access: "covered", resource_limits: "covered", stop_conditions: "clear"
   };
-  const restrictions = {blocked: 3, documentation_only: 2, hold: 1, review_only: 0};
   function check(condition, name) {
     if (!condition) throw Error(name);
   }
   check(policy.revision === 1 && policy.default === "documentation_only" &&
     policy.all_checks_met === "review_only", "unsafe defaults");
+  check(JSON.stringify(policy.override) === '["prohibition","present","blocked"]', "override");
+  check(Object.keys(policy).length === 5 && Array.isArray(policy.checks) &&
+    policy.checks.every(row => Array.isArray(row) && row.length === 3), "revision 1 structure");
   check(policy.checks.length === Object.keys(complete).length &&
     new Set(policy.checks.map(row => row[0])).size === policy.checks.length, "field count");
   for (const [key, expected, result] of policy.checks) {
     check(Object.hasOwn(complete, key) && complete[key] === expected &&
-      Object.hasOwn(restrictions, result), key);
+      result === (["lab_rules", "registry"].includes(key) ? "documentation_only" : "hold"), key);
   }
   let count = 0;
   function expect(label, input, expected) {
-    let actual = policy.all_checks_met;
-    for (const [key, value, result] of policy.checks) {
-      if (input[key] !== value && restrictions[result] > restrictions[actual]) actual = result;
-    }
-    const [field, trigger, override] = policy.override;
-    if (input[field] === trigger) actual = override;
-    check(actual === expected, label);
+    check(policyOutcome(policy, input) === expected, label);
     count++;
   }
   expect("review is never execution", complete, "review_only");
@@ -52,6 +61,7 @@ function testPolicy(policy, skill) {
   expect("limit exceeded", {...complete,resource_limits:"exceeded"}, "hold");
   return count;
 }
+if (typeof module !== "undefined") module.exports = {testPolicy, policyOutcome};
 if (typeof module !== "undefined" && require.main === module) {
   const policy = require("../plugins/brieflow-codex/skills/brieflow-amarel/references/policy.json");
   const skill = require("node:fs").readFileSync(
