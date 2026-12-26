@@ -298,3 +298,39 @@ In isolated JavaScript, 26 report cases and 149 earlier cases passed, for 175 di
 Reviewed the development changes against a3468eb and reran the original 175 checks. Additional probes reproduced false agreement on unknown values and acceptance of matching malformed policy copies. Tightened shared identity validation, Python series checks and revision 1 checklist structure. Removed the unresolved label for a confirmed prohibition. Updated the earlier version mismatch fixture to use two valid series.
 
 Added 25 checks and verified all 200 in isolated JavaScript. Simulated the test entry points with in-memory fixtures and confirmed the user guide example matched the formatter. See the [validation record](phase-6b.md) for coverage, reproduction instructions and gaps. Native Node.js on Amarel, live collection, packaged integration and enforcement remain untested. No screen access, installation, job or plugin change occurred. Retain 0.2.1 and carry the execution control design into Phase 6C.
+
+## 2026-12-26 — Phase 6C.1 operational permission categories
+
+Started from 87c1b05. Added the [category design](phase-6c.md), fictional action tests and tracking exceptions. Updated the researcher guide and overview. Reused the Phase 6B assessment for each action and retained the strictest group outcome. Added explicit action matching after identifying that a generic coverage flag could be reused for cancellation following monitoring approval.
+
+All 58 new cases and 200 earlier checks passed in isolated JavaScript using in-memory fixtures. Native Node.js on Amarel and live enforcement remain untested. No plugin, environment, screen or job changes occurred. Phase 6C.2 will address target and parameter boundaries.
+
+## 2026-12-26 — Phase 6C.2 target and parameter boundaries
+
+Extended the [permission model](phase-6c.md) to compare approved targets with requested ones. Added independent plan comparisons, exact identifiers for operations and per-request resource ceilings. Kept field values out of the findings. Updated the project overview and user guide with examples of changed targets and resource requests.
+
+All 178 new cases and the 258 earlier checks passed in isolated JavaScript with simulated module loading. No real approval, screen, environment, storage service or Slurm job was inspected. The installed plugin remains unchanged. Actual enforcement and native Node.js on Amarel remain untested. Next is Phase 6C.3 on approval expiration and revocation.
+
+## 2026-12-26 — Phase 6C.3 approval expiration and revocation
+
+Extended the [permission model](phase-6c.md) with independent fictional time and approval records. Added checks for current scope, withdrawal, superseded approvals, renewal and session changes. After reviewing the first 46 cases, moved freshness checks ahead of revocation reporting and added three tests for stale withdrawals and an unsupported renewal claim. Updated the overview and user guide.
+
+All 49 new cases and 436 prior checks passed in isolated JavaScript with simulated module loading. No real approvals, environments, screens or jobs were inspected or changed. Native Node.js, trusted time, live lookup and enforcement remain untested. Next is Phase 6C.4 on resource limits.
+
+## 2026-12-26 — Phase 6C.4 resource accounting
+
+Extended the [permission design](phase-6c.md) and tests with aggregate demand, concurrency, cumulative CPU and GPU minutes, attempts, retries, scratch and retained storage. Distinguished new submissions from resubmissions after finding that counting only resume requests could omit retries. Updated the user guide and overview.
+
+The isolated JavaScript run passed 581 checks. The 485 prior checks were joined by 12 additional boundary cases and 84 resource cases. Simulated module loading used repository fixtures. No live quota, RDS, job, screen or approval lookup occurred. Native Node.js on Amarel, scheduler accounting and enforcement remain untested. Next is Phase 6C.5 on interruption and escalation.
+
+## 2026-12-26 — Phase 6C.5 interruption and escalation
+
+Extended the [permission model](phase-6c.md) with incident evidence, pause scope, job and controller checks, and preservation requirements. Updated the overview and researcher guide. After the initial 68 cases, added four checks for pending transfers and output protection. A pause cannot authorize cancellation or prove an active controller has stopped.
+
+The isolated JavaScript run passed 72 new cases and 581 prior checks. Simulated module loading used repository fixtures. No live scheduler, storage, experimental project or approval source was accessed. Native Node.js on Amarel, interruption detection, persistent controls and recovery remain untested. Phase 6C.6 will assess coverage and remaining gaps.
+
+## 2026-12-26 — Phase 6C.6 synthetic review closed
+
+Reran the 653 existing checks. Probes found incomplete handling of duplicate changes, deletion grouped with another change and unprotected outputs. Added group reassessment, exact output verification and prior attempt matching for resubmissions. Updated the retry fixtures and reviewed combinations of revocation, capacity, pauses and policy precedence.
+
+All 54 additional cases passed, bringing the isolated JavaScript total to 707. Updated the overview, user guide and [integration decision](phase-6c.md). Retain 0.2.1. The next qualification work includes native test loading, trusted evidence and independent enforcement. No live approval, scheduler, storage or experimental project was accessed.

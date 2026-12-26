@@ -209,3 +209,55 @@ A matching screen name cannot establish current approval. Even a fully consisten
 The development tests covered all twelve combinations of the three identity findings and four permission outcomes. For example, two records that both say “unknown” about the Python version leave that version unverified. When the intended version is known and a different valid version is observed, the report flags a mismatch.
 
 The examples use fictional records. They cannot tell you which copy of Brieflow your screen used. Version 0.2.1 still provides documentation and permission review only. No installation or environment change is needed for this milestone.
+
+### Can I approve several actions together?
+
+Yes. You can name several activities in one approval. The proposed review checks each activity separately against that approval.
+
+For example, permission to check whether a job is running covers monitoring. Cancelling it requires coverage for cancellation. If you request both and only monitoring is covered, the combined review puts the request on hold and explains which activity lacks coverage.
+
+Reading private information also needs permission, even when no file changes. A preview may write logs or change workflow state. The Phase 6C.1 examples illustrate how to review these requests. Plugin 0.2.1 cannot perform them.
+
+### What happens if the target changes?
+
+Suppose you approve transferring a particular summary to one destination. Changing the recipient or destination requires a fresh review, even if the summary stays the same. Similarly, approval to cancel one job does not extend to another submission that happens to have the same job number.
+
+In the fictional tests, an approval for up to four CPUs can cover a request for two CPUs if every other condition is satisfied. A request for eight exceeds that limit. The example is not a recommended Amarel allocation.
+
+These checks are under development. The installed plugin cannot verify targets, enforce resource limits or act on an approval.
+
+### What happens when approval expires or is withdrawn?
+
+Suppose you approve monitoring a job from 9 a.m. until noon. In the fictional review, monitoring can be considered at 9 a.m. At noon the window has closed. If you withdraw approval earlier, the old permission record cannot restore it. Continuing would require renewed approval and a fresh review.
+
+After a disconnection, the proposed assistant would check the screen, job and current approval again. You would only need to renew approval if the existing permission no longer covers the work. Missing evidence must be resolved first.
+
+Withdrawal of monitoring permission does not cancel a running job. Cancellation requires separate coverage. These examples describe the Phase 6C.3 design. The installed plugin cannot track withdrawals or control jobs.
+
+### Can two small jobs exceed an approved limit together?
+
+Yes. Suppose you authorize up to eight CPUs at once. Four are already in use and two more are committed. A new four-CPU request would bring the total to ten. The proposed review would flag the excess even if four CPUs are allowed for an individual job.
+
+A failed job may already have used part of the time budget. A retry needs coverage for another attempt. A new job number does not erase earlier use or authorize extra memory.
+
+For storage, check the working space and number of files on scratch separately from the space and file capacity needed for retained copies on Rutgers Research Data Storage. The lab shares 10 TB. Current free space and other commitments determine how much more can be stored.
+
+These examples use fictional records. Plugin 0.2.1 cannot check live balances, reserve space, retry jobs or enforce resource limits.
+
+### What happens if I disconnect or ask to pause?
+
+A lost connection leaves the job's status uncertain. A job or its workflow controller may still be running. The proposed review holds another launch until the status is confirmed. It also holds a preview because the launcher can change workflow state.
+
+“Pause all operations” includes monitoring. “Pause new work” leaves room for a separately authorized status check. Neither instruction cancels a running job. A cancellation request needs its own approval and confirmation of the exact job.
+
+After a timeout or memory failure, preserve the logs and partial results. Review the cause and remaining resource allowance before considering a retry. If a transfer to permanent storage was interrupted, keep the working copy until the destination is verified.
+
+These are examples of the proposed review. Plugin 0.2.1 cannot detect interruptions, stop jobs or recover an analysis.
+
+### Why might two approved activities need separate reviews?
+
+Suppose you approve copying an output to permanent storage and removing the working copy after verification. A proposed transfer cannot prove that the copy arrived. The Phase 6C model puts the combined request on hold. Confirm that the exact output was preserved before reviewing any separately covered removal. Keep the working copy if that evidence is missing.
+
+The model also flags repeated submissions for the same work. Confirm whether the first request produced a job before considering another submission. A request to retry a failed job needs to identify the original attempt.
+
+Phase 6C used fictional examples. Plugin 0.2.1 cannot enforce these checks or verify a transfer on Amarel.

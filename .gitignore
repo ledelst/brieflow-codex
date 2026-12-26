@@ -46,3 +46,5 @@
 !/tests/identity.test.js
 !/tests/combined.test.js
 !/tests/report.test.js
+!/docs/development/phase-6c.md
+!/tests/permissions.test.js

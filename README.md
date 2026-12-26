@@ -8,6 +8,8 @@ A Codex plugin and repository-local skill for researchers using Brieflow for fix
 
 **[Phase 6B synthetic review](docs/development/phase-6b.md) complete.** All 200 checks passed across the permission and identity tests. The [fictional researcher report](docs/users/README.md#reading-a-fictional-identity-report) demonstrates the design. Plugin 0.2.1 has no live identity inspector.
 
+**[Phase 6C synthetic review](docs/development/phase-6c.md) complete.** All 707 checks across Phases 6A–6C passed with fictional evidence. Live controls remain unqualified. Plugin 0.2.1 still provides documentation and permission review only.
+
 ## For researchers
 
 Start with the [researcher guide](docs/users/README.md). Open this repository in Codex and check for `brieflow-amarel` in the skill selector. For a documentation-only check, ask it to explain the reviewed versions without running commands or accessing experimental data.
